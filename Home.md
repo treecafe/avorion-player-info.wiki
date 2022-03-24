@@ -19,7 +19,7 @@ Break the rules, you may get one warning before being banned permanently. Rule i
 
 ***
 
-Rules for Tree Cafe 2
+### Rules for Tree Cafe 2
 (this is the Boxelware-provided, 4net hosted server)
 
 01. Be nice
