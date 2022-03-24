@@ -18,3 +18,26 @@
 Break the rules, you may get one warning before being banned permanently. Rule interpretation is up to the admins. **This is a free service and we reserve the right to deny anyone access for any reason.**
 
 ***
+
+Rules for Tree Cafe 2
+(this is the Boxelware-provided, 4net hosted server)
+
+01. Be nice
+02. No drama. No begging.
+03. No cheating
+04. No Griefing
+05. No insulting/hate speech to other players
+06. No Combat Logging (log out in combat to avoid destruction)
+07. Using any sort of bug/hack/exploit is not allowed. No warning, just direct ban for this.
+08. No stations in 0:0 and no unattended vessels
+09. Do not give away any Avorion or Ogonite to players who have not yet overcome the barrier
+10. Do not exploit factions to have players attacked
+11. Do not board or destroy faction stations
+12. Do not build a big ship and push around asteroids
+13. Do not use methods to exceed the volume limits and build huge ships
+14. Do not attack other players
+15. Use English in public chat (/all /sector) so we can easily enforce these rules
+
+Rule interpretation is up to the admins and you will be banned if an admin decides you broke the rules.
+
+***
