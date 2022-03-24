@@ -32,7 +32,7 @@ The Boxelware-provided server (Tree Cafe 2, aka TC2 or server2) doesn't have fix
 ***
 
 ### Rules for Tree Cafe 1
-(also Tree Cafe Legacy)
+(these also apply to Tree Cafe Legacy)
 
 1. Be nice.
 2. No drama. No begging.
