@@ -3,6 +3,7 @@
 ***
 
 ### Rules for Tree Cafe 1
+(also Tree Cafe Legacy)
 
 1. Be nice.
 2. No drama. No begging.
