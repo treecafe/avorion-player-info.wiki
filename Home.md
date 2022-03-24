@@ -1,18 +1,18 @@
 **Welcome to the player information page for the Tree Cafe Avorion servers!**
 
-Production (server1 / TC1) name: ** [US] Tree Cafe 1 - PvE** [steam://connect/avorion.tree.cafe:27020](steam://connect/avorion.tree.cafe:27020)  
+Production (server1 / TC1) name: **[US] Tree Cafe 1 - PvE** [steam://connect/avorion.tree.cafe:27020](steam://connect/avorion.tree.cafe:27020)  
 Direct (if Steam down): `avorion.tree.cafe:27003`  
 Report issues in #avorion-server1-issues  
 Server automatically restarts twice a day (05:12 and 16:12 US/East timezone)  
 Last wipe 2022-03-07 @ ver 2.0.11 (previous wipe 2020-03-09 for 1.0)  
 
-Secondary (server2 / TC2) name: ** [US] Tree Cafe 2 - PvE** [steam://connect/avorion.tree.cafe:27020](steam://connect/avorion.tree.cafe:27020)  
+Secondary (server2 / TC2) name: **[US] Tree Cafe 2 - PvE** [steam://connect/avorion.tree.cafe:27020](steam://connect/avorion.tree.cafe:27020)  
 This server is provided by Boxelware/4net.  
 Report issues in #avorion-server2-issues  
 Server automatically restarts once a day.  
 Last wipe 2021-09-07 for 2.0  
 
-Old Production (Legacy / TC3) name: ** [US] Tree Cafe Legacy - PvE**  
+Old Production (Legacy / TC3) name: **[US] Tree Cafe Legacy - PvE**  
 The former Tree Cafe 1 prior to the recent wipe. Galaxy from 2020-03-09.  
 Report issues in #avorion-legacy-issues  
 Server automatically restarts twice a day (05:12 and 16:12 US/East timezone)  
